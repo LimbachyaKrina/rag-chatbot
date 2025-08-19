@@ -1,0 +1,54 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache / compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE settings
+.vscode/
+.idea/
+
+# Environment variables / secrets
+.env
+*.env
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest / coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Data / experiments / ML checkpoints
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.joblib
+*.pkl
+*.pickle
+
+# Uploaded PDFs / temporary files
+uploads/
+tmp/

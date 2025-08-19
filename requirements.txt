@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+numpy
+faiss-cpu
+rank-bm25
+transformers
+sentence-transformers
+python-dotenv
+python-multipart
+pdfplumber==0.10.3
+PyMuPDF==1.24.2
+pytesseract==0.3.10
+pandas==2.2.2
+pillow==10.3.0
